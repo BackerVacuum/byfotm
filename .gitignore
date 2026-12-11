@@ -1,0 +1,38 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad
+xcuserdata/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Secrets / local
+*.xcconfig.local
+secrets.plist
+
+# Generated App Store screenshots (regenerate locally)
+docs/store-screenshots/raw/
+docs/store-screenshots/out/
+
+# Private App Store review material - never commit (contains funded test seed)
+review-private/
+
+# Agent / tooling artifacts (never publish)
+.claude/
+CLAUDE.md
+graphify-out/
+
+# Local marketing / working material (large, not part of the product)
+PrivaMesh-screens/
+screens/
+updates/

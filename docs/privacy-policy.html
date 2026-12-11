@@ -1,0 +1,91 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PrivaMesh — Privacy Policy</title>
+<link rel="stylesheet" href="style.css" />
+  <link rel="canonical" href="https://privamesh.org/privacy-policy">
+  <meta name="robots" content="noindex, follow">
+  <meta http-equiv="refresh" content="0; url=https://privamesh.org/privacy-policy">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="logo.png" alt="PrivaMesh logo" />
+    <h1>Privacy Policy</h1>
+    <div class="tag">PrivaMesh · Last updated: 2026</div>
+  </header>
+
+  <p>PrivaMesh is a private, end-to-end encrypted messenger. Your messages, contacts, and keys stay on your device; message content is never readable by us or anyone else. To cover message delivery costs on your behalf (so you never need to buy or hold any cryptocurrency), the app uses a small <strong>delivery relay</strong> service. This policy explains exactly what that service receives and what it does not.</p>
+
+  <h2>Summary</h2>
+  <ul>
+    <li><strong>We cannot read your messages.</strong> They are end-to-end encrypted; keys stay on your device.</li>
+    <li><strong>No name, email, or phone number.</strong> Your identity is a key pair you control.</li>
+    <li>No analytics, ads, or tracking SDKs.</li>
+    <li>A <strong>delivery relay</strong> covers delivery costs for you and enforces your purchased message allowance. It receives the minimum needed and never message content.</li>
+  </ul>
+
+  <h2>What we do NOT collect</h2>
+  <ul>
+    <li>Your messages or their content (end-to-end encrypted; we cannot decrypt them)</li>
+    <li>Your contacts or contact graph</li>
+    <li>Your name, email, phone number, or precise location</li>
+    <li>Analytics, usage profiling, or advertising identifiers</li>
+    <li>Your account keys or recovery phrase</li>
+  </ul>
+  <p>We do not use third-party analytics, advertising, or tracking SDKs.</p>
+
+  <h2>The delivery relay (message sponsorship)</h2>
+  <p>Every message is written to the public Solana blockchain, which charges a small network fee. So that you never have to buy or hold any cryptocurrency, PrivaMesh operates a <strong>delivery relay</strong> that pays those fees from an app-funded account and enforces the message allowance you obtained through Apple In-App Purchase. When you send a message, reserve a nickname, or publish your profile to search, the app contacts the relay, which receives:</p>
+  <ul>
+    <li><strong>The encrypted message and where it goes</strong> — only the <em>encrypted</em> payload (the relay cannot read it) and a one-time <strong>stealth</strong> recipient address. The relay builds the transaction itself, signs it with a one-off key and pays for it. Your real account address is never in it.</li>
+    <li><strong>Your device's IP address</strong> — as with any network request; used only to route the request, not to profile you.</li>
+    <li><strong>Your Apple purchase receipt (JWS)</strong> — to verify an active PrivaMesh+ subscription or message pack. Verification is cryptographic; we receive no card or payment details.</li>
+    <li><strong>A per-account token</strong> — used to count your remaining message allowance. It is not your name, account address, or Apple ID, and is not linked to your identity.</li>
+  </ul>
+  <p>The relay stores only <strong>quota counters</strong> (messages remaining), keyed by that token, to enforce your allowance and protect the shared delivery account from abuse. It does <strong>not</strong> store message content (it cannot read it) and does not sell or share this data.</p>
+
+  <h2>Data stored on your device only</h2>
+  <p>The following never leaves your device and is never transmitted to us:</p>
+  <ul>
+    <li>Your <strong>recovery phrase</strong> and cryptographic keys — stored in the iOS Keychain, optionally locked behind Face ID / passcode.</li>
+    <li><strong>Decrypted messages, contacts, and chat history</strong> — stored locally, removable at any time.</li>
+    <li>App preferences (theme, language, notification settings).</li>
+  </ul>
+  <p>Deleting the app removes this local data. Your delivered ciphertext remains on the public transport, undecryptable without your keys.</p>
+
+  <h2>Data on the public transport</h2>
+  <p>PrivaMesh delivers messages as encrypted payloads over a public, decentralized, append-only transport. Therefore:</p>
+  <ul>
+    <li>The <strong>encrypted ciphertext</strong> of messages is publicly visible on the transport, but is unreadable without the recipient's keys.</li>
+    <li>Delivery metadata (existence, timestamp, payer) is public, as on any public transport. PrivaMesh reduces linkability with one-time <strong>stealth addresses</strong>, <strong>ephemeral</strong> per-message signers, an app-paid payer (your address never appears), and optional <strong>cover traffic</strong>.</li>
+    <li>This data is immutable and outside our control. We cannot delete it.</li>
+  </ul>
+
+  <h2>Third parties</h2>
+  <ul>
+    <li><strong>Network transport provider</strong> — the app and relay connect to a transport endpoint to read and submit messages. That provider may observe request metadata (including IP), like any internet service.</li>
+    <li><strong>Cloudflare</strong> — the delivery relay runs on Cloudflare Workers, which processes requests on our behalf.</li>
+    <li><strong>Apple</strong> — In-App Purchases (PrivaMesh+ and message packs) are processed by Apple via StoreKit. Apple's privacy policy applies. We receive no payment details.</li>
+  </ul>
+
+  <h2>Encryption</h2>
+  <p>Messages are end-to-end encrypted using the X3DH key-agreement protocol and the Double Ratchet (AES-256-GCM). Keys are generated and held on your device only.</p>
+
+  <h2>Children</h2>
+  <p>PrivaMesh is not directed to children. An age rating of 16+ applies.</p>
+
+  <h2>Changes</h2>
+  <p>We may update this policy. Material changes will be reflected in the app and on this page.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or reports: <a href="mailto:privamesh@proton.me">privamesh@proton.me</a></p>
+
+  <hr />
+  <p class="muted"><a href="index.html">← PrivaMesh</a> · <a href="terms.html">Terms of Use</a></p>
+</div>
+</body>
+</html>
